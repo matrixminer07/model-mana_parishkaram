@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['closed manhole', 'open manhole']
+
+roboflow:
+  workspace: yolov5-lw9t6
+  project: manhole-hatch-1
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolov5-lw9t6/manhole-hatch-1/dataset/2
