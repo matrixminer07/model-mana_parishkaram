@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['waterlogging']
+
+roboflow:
+  workspace: roadscanai
+  project: waterlogging-ltccv-9sznf
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/roadscanai/waterlogging-ltccv-9sznf/dataset/2
