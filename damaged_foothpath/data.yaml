@@ -1,0 +1,21 @@
+# Dataset config for YOLOv8 - broken footpath / walkway detection
+# Expected layout (Roboflow / YOLO format):
+#   train/images, train/labels
+#   valid/images, valid/labels
+#   (optional) test/images, test/labels
+
+path: .                                                                    # dataset root (folder containing this file)
+train: train/images
+val: valid/images
+# test: test/images
+
+# Class names - EDIT to match your labels exactly (order = class id 0, 1, 2...)
+names:
+  0: broken_footpath
+
+# If you labelled multiple damage types, use something like:
+# names:
+#   0: crack
+#   1: pothole
+#   2: broken_tile
+#   3: uneven_surface
